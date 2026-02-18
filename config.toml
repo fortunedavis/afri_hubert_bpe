@@ -1,0 +1,31 @@
+[credentials]
+huggingface_token = ""
+wandb_key = ""
+
+
+[logging]
+enable_save_to_db = true
+logging_strategy = "steps"
+logging_steps = 10
+logging_first_step = true
+
+[wandb]
+wandb_project = "hubert_asr_bpe_fongbe"
+wandb_log_model = "checkpoint"
+wandb_watch = "all"
+log_freq = 1000
+
+[dataset]
+path = "fortunedavis/ffstc_asr_base"
+num_proc = 4
+
+[data_collator]
+padding = true
+pad_to_multiple_of = 8
+
+[optimizer]
+lr = 5e-5
+
+[scheduler]
+max_lr = 0.0001
+
